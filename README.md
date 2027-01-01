@@ -650,6 +650,7 @@ Solutions are organized by platform and topic whenever possible. As I continue l
 | [0033-search-in-rotated-sorted-array](https://github.com/premxpagar/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/premxpagar/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/premxpagar/DSA/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/premxpagar/DSA/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/premxpagar/DSA/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/premxpagar/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/premxpagar/DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -866,4 +867,8 @@ Solutions are organized by platform and topic whenever possible. As I continue l
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/premxpagar/DSA/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/premxpagar/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
